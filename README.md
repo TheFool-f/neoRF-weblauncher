@@ -8,7 +8,11 @@
     - 学习到“异步概念”，构思了后续此项目开发的大体技术脉络（异步定时任务与缓存更新）
     - 学习到从exe可执行文件路径倒推到项目中的jar文件地址，用于保证项目可移植性
     - 学到关于结构体的提前声明（全局？局部？为什么穿透了函数）
-
+- 2026.12.6
+    - 配置了服务器activate，状态获取，stop三个接口
+    - 处理好了stdin的数据共享问题
+    - 写好了sendcommand，等待功能扩展
+    -现有bug：result格式中不识别当前error的格式，需要全部调整
 
 
 ## NOTE
@@ -22,7 +26,35 @@
 
 
 
+python
+后端：flask django fastapi websocket restfulapi规范
 
+页面与前端：tkinter 
+web : css/js/html django-template  简易php-webserver开发 面包屑导航
+
+爬虫： requests bs4 selenium  
+
+数据库与数据结构化：mysql sqlite json csv  docx2pdf base编码
+
+ai: agent workflow langchain rag prompt tool-calling mcp skill ollama tts-api语音合成 各厂api调用配置 deepseek-harness
+
+自动化： 影刀 selenium pyautogui   pydirectinput pynput win32api win32con ctypes keyboard库 
+
+开发技术：threading 多线程 async异步 
+
+git协作开发
+
+github个人主页
+
+
+嵌入式：stm32/esp32 所有类型传感器与执行器 mqtt Bluetooth wifi mixio物联网 
+
+
+
+linux系统：ubuntu/arch 常态化使用
+
+rust 
+后端：axum 
 
 
 

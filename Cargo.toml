@@ -5,7 +5,8 @@ edition = "2024"
 
 [dependencies]
 axum = "0.8.9"
-tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "net", "process", "io-util", "sync","derive"] }
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "net", "process", "io-util", "sync", "io-std"] }
+serde = { version = "1.0", features = ["derive"] }
 
 tower-http = "0.7.1"
 
