@@ -4,7 +4,6 @@ use axum::{
 };
 
 use tokio::net::TcpListener;
-use std::sync::Arc;
 
 mod server;
 
@@ -14,9 +13,7 @@ mod functions;
 
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {
-    let state = server::ServerState {
-        stdin_tx: Arc::new(tokio::sync::RwLock::new(None)),
-    };
+    let state = server::ServerState::default();
     let app: Router = Router::new()
         .route("/", get(functions::home))
         .route("/announcements/one", get(functions::announcement_one))
