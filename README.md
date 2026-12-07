@@ -12,8 +12,11 @@
     - 配置了服务器activate，状态获取，stop三个接口
     - 处理好了stdin的数据共享问题
     - 写好了sendcommand，等待功能扩展
-    -现有bug：result格式中不识别当前error的格式，需要全部调整
-
+    - 【done】现有bug：result格式中不识别当前error的格式，需要全部调整
+- 2026.12.8
+    - 解决了路由需要的http-error格式问题，将result格式中的box添加外层封装，保证前端和后端都能拿到合适报错。
+    - 三个管道添加到了共享的serverstat中
+    - 补充注释：stdtx用于接收命令队列，然后依次发送到stdin中
 
 ## NOTE
 1. async fn异步函数：
